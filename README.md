@@ -197,7 +197,7 @@ Terima kasih telah menggunakan dan mendukung Qalby Nusantara.
 ![Al-Qur'an Qalby](screenshots/quran.png)
 
 ### 🕌 Jadwal Salat
-![Jadwal Salat](screenshots/jadwal-salat.png)
+![Jadwal Salat](screenshots/prayer.png)
 
 ### 📚 Hadis
 ![Hadis](screenshots/hadits.png)

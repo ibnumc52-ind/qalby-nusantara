@@ -204,3 +204,9 @@ Terima kasih telah menggunakan dan mendukung Qalby Nusantara.
 
 ### 🌸 Asmaul Husna
 ![Asmaul Husna](screenshots/asmaul-husna.png)
+
+## 💚 Dukung Pengembangan Qalby Nusantara
+
+Qalby Nusantara dikembangkan secara mandiri dan dapat digunakan secara gratis. Jika aplikasi ini bermanfaat untuk aktivitas ibadah harianmu, kamu bisa memberikan dukungan sukarela melalui Saweria:
+
+[![Dukung via Saweria](https://shields.io)](https://saweria.co/IbnuMC4)
